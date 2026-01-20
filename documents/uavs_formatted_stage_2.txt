@@ -1,0 +1,419 @@
+
+## Unknown
+
+### Section Summary:
+The document appears to be a review; however, it lacks specific content necessary for a comprehensive summary. There are no key concepts, arguments, methods, or examples provided, which limits the ability to extract meaningful insights. The metadata indicates that the source is "uavs.txt," suggesting a potential focus on Unmanned Aerial Vehicles (UAVs), yet no relevant details or discussions regarding UAVs or related topics are present in the text. As it currently stands, the document is uninformative and requires additional context or content to facilitate a more substantial analysis. Without further information, it is challenging to derive any technical points or insights that would contribute to a deeper understanding of the subject matter.
+
+### Chunk Summaries:
+- - The document appears to be a review but lacks specific content to summarize.
+- No key concepts, arguments, methods, or examples are provided in the text.
+- The metadata indicates the source is "uavs.txt," but no details about UAVs (Unmanned Aerial Vehicles) or related topics are mentioned.
+- The document is currently uninformative and requires additional context or content for a meaningful summary.
+
+
+## 0. Integrating Cognitive Radio with Unmanned Aerial Vehicles: An Overview
+
+### Section Summary:
+This section provides an overview of the integration of Cognitive Radio (CR) technology with Unmanned Aerial Vehicles (UAVs), emphasizing the need for autonomous flight and communication capabilities in UAV operations. UAVs typically operate in unlicensed spectrum bands, which leads to competition with mobile devices for bandwidth. CR enhances UAV communication by employing software-defined transmission, allowing for dynamic channel selection tailored to specific application requirements. This adaptability is crucial for supporting high-connectivity technologies such as Smart Cities, 5G networks, the Internet of Things (IoT), and the emerging Internet of Flying Things (IoFT). The paper reviews the current state of CR in UAV communications, discusses advanced methodologies, and outlines specifications for low-cost testbeds designed for real data experiments. Additionally, it identifies future opportunities and challenges in the integration of CR with UAV technology, highlighting the potential for improved communication efficiency and reliability in various applications.
+
+### Chunk Summaries:
+- - **Key Concepts**: UAVs require autonomous flight and communication capabilities; they often operate in unlicensed spectrum bands, facing competition from mobile devices.
+- **Cognitive Radio (CR)**: Enhances UAV communication by using software-defined transmission instead of fixed frequencies, optimizing channel selection based on application needs.
+- **Applications**: CR is vital for high-connectivity technologies like Smart Cities, 5G, IoT, and the Internet of Flying Things (IoFT).
+- **Research Overview**: The paper reviews CR's role in UAV communications, discusses state-of-the-art methods, and presents low-cost testbed specifications for real data experiments.
+- **Future Directions**: Identifies opportunities and challenges in integrating CR with UAV technology.
+
+
+## 1. Introduction
+
+### Section Summary:
+Unmanned Aerial Vehicles (UAVs), commonly known as drones, are aircraft that operate without onboard passengers and rely on stable hardware, software, and secure communication technologies. Initially developed for military applications, UAVs have expanded their utility to various fields, including video streaming, photography, monitoring, rescue operations, traffic control, and disaster recovery. The integration of UAVs into 5G networks significantly enhances Internet of Things (IoT) capabilities, facilitating the emergence of the Internet of Flying Things (IoFT), which supports real-time communication and high-resolution data access. Additionally, Cognitive Radio (CR) technology plays a crucial role in enabling Dynamic Spectrum Access (DSA), addressing challenges related to spectrum scarcity and security by allowing UAVs to adaptively switch communication channels. Despite the potential benefits, the integration of CR with UAVs remains underexplored, presenting research opportunities that include addressing the impacts of mobility and ensuring hardware compatibility. This intersection of technologies opens new avenues for future research in optimizing UAV operations and communication.
+
+### Chunk Summaries:
+- - **Definition**: UAVs (drones) are aircraft without onboard passengers, requiring stable hardware, software, and secure communication technologies.
+- **Applications**: Originally military, UAVs are now used for video streaming, photography, monitoring, rescue, traffic control, and disaster recovery.
+- **5G Integration**: UAVs are integral to 5G networks, enhancing IoT capabilities and enabling the Internet of Flying Things (IoFT) for real-time communication and high-resolution data access.
+- **Cognitive Radio (CR)**: A technology enabling Dynamic Spectrum Access (DSA) to address spectrum scarcity and security issues, allowing UAVs to adaptively switch channels.
+- **Research Opportunities**: Integration of CR with UAVs is underexplored, presenting challenges like mobility impact and hardware compatibility, which opens avenues for future research.
+
+
+## 2. Related Works
+
+### Section Summary:
+The section on Related Works discusses the development of Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs), emphasizing the selection of suitable Software-Defined Radio (SDR) hardware and software for aerial wireless exploration. Powell et al. provide a comparative overview of SDRs, including hardware specifications and software calibration. AERPAW is highlighted as a testing platform for wireless advancements using SDRs. Jacob et al. survey CR applications in aeronautics, while Saleem et al. focus on the integration of CR with UAVs, addressing challenges and future research directions. UAVs, defined as autonomous or remotely controlled aerial vehicles, have diverse applications across military, civilian, and commercial sectors. Their classification is based on weight, altitude, and endurance, with examples like the DJI Inspire 2. The work particularly addresses communication for micro and mini UAVs, considering battery constraints that can account for over 30% of their weight. CR is defined as a radio that adapts to its environment, with key components including spectrum sensing, management, sharing, and mobility, typically implemented using SDRs and single-board computers.
+
+### Chunk Summaries:
+- - **Key Concepts**: Development of Cognitive Radio (CR)-based UAVs requires selecting appropriate Software-Defined Radio (SDR) hardware and software for aerial wireless exploration.
+- **Technical Methods**: Powell et al. provide a comparative overview of SDRs, detailing hardware specifications, power measurements, and software calibration/benchmarking.
+- **Case Study**: AERPAW is presented as a platform for testing wireless advancements and protocols using SDRs.
+- **Surveys**: Jacob et al. survey CR applications in aeronautics, while Saleem et al. focus on CR integration with UAVs, discussing challenges and future research directions.
+- **Background Information**: Overview of UAVs and CR concepts is provided to contextualize the research.
+- - UAVs (Unmanned Aerial Vehicles) are defined as aerial vehicles with embedded computers, capable of flying without a human pilot.
+- They can be remotely controlled or autonomous, with applications in military, civilian, commercial, and scientific fields (e.g., traffic surveillance, disaster management).
+- UAV classification is based on weight, altitude, and endurance, as shown in Table 1.
+- Example: DJI Inspire 2 (mini UAV) weighs 3.3 kg and has a flight time of 27 minutes.
+- Focus of the work is on communication for micro and mini UAVs, considering battery weight and constraints.
+- Batteries can constitute over 30% of UAV weight; the Inspire 2 uses two 4280 mAh batteries weighing 515 g each.
+- - **Definition of Cognitive Radio (CR)**: A radio that senses and adapts to the radio environment, monitors usage patterns, and learns from actions to improve performance.
+- **Operational Role**: Functions as a secondary user (SU) within licensed spectrum bands, ensuring coexistence and protection of primary users (PUs).
+- **Key Components**:
+  1. **Spectrum Sensing**: Detects available spectrum and identifies PUs.
+  2. **Spectrum Management**: Chooses the best available channel.
+  3. **Spectrum Sharing**: Coordinates channel access among users.
+  4. **Spectrum Mobility**: Vacates channels when PUs are detected.
+- **Hardware and Software**: Typically includes software-defined radios (SDRs) and single-board computers (e.g., Raspberry Pi, USRP B200) for implementation.
+
+
+## 4. CR-Based UAVs
+
+### Section Summary:
+**4. CR-Based UAVs Summary**
+
+Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs) leverage Software Defined Radio (SDR) platforms for autonomous radio spectrum management, enhancing communication and operational efficiency. These UAVs integrate computational units that interact with SDR to optimize spectrum usage, crucial for applications like military surveillance and disaster monitoring. The section highlights the importance of CR technology in mitigating security threats such as jamming and GPS spoofing, which are critical for UAVs managing sensitive information.
+
+Despite the challenges of spectrum scarcity, particularly in urban areas, CR enables Dynamic Spectrum Access (DSA), allowing UAVs to identify and utilize idle frequency bands. This adaptability improves Quality of Service (QoS) by enabling UAVs to adjust flight paths and communication frequencies based on real-time spectrum availability. The integration of machine learning techniques enhances spectrum sensing and handover strategies, ensuring efficient channel management. Overall, CR technology significantly enhances UAV capabilities, particularly in the context of 5G networks, by facilitating simultaneous access to multiple wireless channels while addressing energy consumption and operational challenges.
+
+### Chunk Summaries:
+- - **Key Concept**: CR-based UAVs integrate Software Defined Radio (SDR) platforms for autonomous radio spectrum management.
+- **Technical Approach**: These UAVs include a computational unit that interacts with the SDR to make decisions about spectrum usage.
+- **Applications**: The section discusses the necessity and potential applications of CR-based UAVs.
+- **Hardware/Software Characteristics**: Emphasis on the integration of SDR and computational capabilities for effective operation.
+- - **Key Concept**: The critical role of Cognitive Radio (CR) in Unmanned Aerial Vehicles (UAVs).
+- **Argument**: Emphasizes the necessity of integrating CR technology into UAV systems for enhanced performance.
+- **Context**: Discusses the implications of CR for improving communication and operational efficiency in UAV applications.
+- - **Importance of Communication Security**: UAVs are critical systems managing confidential information, making security vital to prevent safety issues.
+- **Types of Attacks**:
+  - **Jamming**: Overloads a spectrum band, causing communication interruptions and increased energy consumption. Cognitive Radio (CR) can switch channels to avoid jamming.
+  - **Location Spoofing**: Involves stronger signals mimicking genuine satellite signals, allowing attackers to control UAV flight paths. More complex against CR devices.
+- **Cognitive Radio (CR) Technology**: Enhances UAV security by mitigating conventional jamming and GPS spoofing attacks, requiring attackers to use sophisticated CR devices and strategies.
+- **Countermeasures**: Strategies for spoofing detection and countermeasures in CR networks are discussed in referenced works.
+- - **Key Concept**: Cognitive Radio (CR) devices can reduce energy consumption in UAVs despite potential computational overload.
+- **Problem**: UAVs face high packet loss in overcrowded spectrum bands, leading to increased energy use for retransmissions.
+- **Method**: Li et al. proposed a joint optimization approach involving medium access control (MAC) and physical layers to enhance energy efficiency in CR networks.
+- **Technical Approach**: CR users sense multiple channels and utilize idle ones for data transmission.
+- **Findings**: Increased channel usage improves bits/joule ratio and bits/second throughput, demonstrating enhanced energy efficiency with more channels.
+- - **Key Concepts**:
+  - Underutilization of radio spectrum despite growth in wireless devices.
+  - Fixed spectrum allocation leads to sporadic use by primary users (PUs) and congestion in bands like Wi-Fi and mobile.
+
+- **Technical Methods**:
+  - Cognitive Radio (CR) technology enables Dynamic Spectrum Access (DSA).
+  - CR-based UAVs can identify and utilize idle spectrum bands for communication.
+
+- **Important Insights**:
+  - Traditional UAVs operate on fixed unlicensed bands (e.g., IEEE S-Band, IEEE L-Band, ISM).
+  - Implementing CR improves communication quality for UAVs, particularly in crowded environments.
+- - UAVs are used for live video broadcasting and sending high-definition images, requiring different bandwidth and packet loss tolerances.
+- Live streaming needs high bandwidth and can tolerate packet loss, while high-definition image transmission requires low bandwidth with no packet loss but allows for delays.
+- CR-based UAVs (Cognitive Radio) can adapt their communication frequency based on application needs, optimizing network performance.
+- This adaptability allows CR-based UAVs to switch from live streaming to low bandwidth for file transfers as needed.
+- CR technology enhances UAV capabilities, including improving communication for terrestrial users in 5G networks through UAV-assisted communications.
+- - **Trend in UAV Usage**: Increasing reliance on UAVs for critical missions (e.g., military surveillance, disaster monitoring).
+- **Challenges**: Infrastructure issues can lead to spectrum scarcity and anomalous behavior of primary users (PUs).
+- **Integration with Cognitive Radio (CR)**: Enhances UAV operations through spectrum sensing and handover capabilities.
+- **Spectrum Scarcity in Urban Areas**: Densely populated regions face overcrowded frequency bands, risking UAV stability and safety.
+- **Quality of Service (QoS)**: CR can improve QoS by relocating UAVs to less occupied frequency bands, stabilizing data transmission.
+- **Flight Path Adjustment**: UAVs can adjust flight paths based on spectrum availability, utilizing frequency band mapping and machine learning for occupancy prediction.
+- - **Key Concepts**:
+  - IoT connects numerous devices for various applications, enhancing efficiency and functionality.
+  - The Internet of Flying Things (IoFT) emerged to integrate UAVs into IoT, addressing unique challenges of Flying Ad hoc Networks (FANETS).
+
+- **Technical Methods**:
+  - IoFT research differs from IoT, focusing on specific challenges related to UAV integration.
+
+- **Challenges**:
+  - Regulatory issues, hardware/software limitations, and security concerns are prominent in IoFT.
+  - Security challenges span multiple layers: physical, data link, transport, session, and application.
+
+- **Definitions**:
+  - IoFT: A research field focused on the integration of UAVs within the IoT framework.
+- - UAVs are crucial for 5G and beyond 5G (B5G) as future dronecell networks.
+- Cellular-connected UAV communication presents unique characteristics compared to traditional cellular communication, leading to new research challenges and opportunities.
+- Zeng et al. provide an overview of 5G in UAV communications, highlighting emerging technologies and challenges.
+- Cognitive Radio (CR) is identified as an enabling technology for UAVs in 5G networks.
+- CR-based UAVs can simultaneously access wireless channels and perform various roles, including traffic surveillance, disaster management, and package delivery.
+- - **Key Concepts**: Cognitive Radio (CR) hardware typically includes a Software Defined Radio (SDR) and a computer platform. Energy consumption and size are critical factors for UAV integration.
+- **Technical Methods**: The SKIRL platform, developed by Young and Bostian, is a low-cost RFIC-based CR platform designed for small UAVs, utilizing the Hope RF RFM22B radio and BeagleBoard-xM computer.
+- **Important Examples**:
+  - **Hope RF RFM23B**: 16 mm x 16 mm, energy consumption of 0.306 Wh.
+  - **USRP B200**: 97 mm x 155 mm, energy consumption up to 4.092 Wh.
+- **Definitions**: Energy capacity of a typical UAV lithium battery (LiFe SourceHCAM6426) is 12 Wh, highlighting the importance of minimizing energy use in UAV applications.
+- - **Key Concepts**: Cognitive Radio (CR) software design encompasses various categories, including MAC protocols, routing algorithms, and machine learning for channel occupancy prediction.
+- **Categories Summarized**:
+  - **Spectrum Sensing Algorithms**: Focus on detecting transmitters and identifying spectrum holes.
+  - **Spectrum Handover Methods**: Techniques for transitioning between frequency channels.
+  - **Simulation Software**: Tools for modeling and testing CR applications.
+- **Technical Approaches**: Emphasis on algorithms and methods that enhance spectrum management in CR systems.
+- - **Spectrum Sensing**: The process of analyzing radio data to determine spectrum occupancy.
+- **Detection Methods**:
+  - **Energy Detector**: Low-cost, compares signal samples to a threshold; downside is fixed threshold leading to potential false positives.
+  - **Matched Filter**: Compares current signal with previous samples; more accurate but requires prior knowledge of the transmitter signal.
+  - **Cyclostationary Feature Detection**: Uses spectral correlation to distinguish between noise and user signals; computationally complex and time-consuming.
+- **Machine Learning Approaches**:
+  - **Artificial Neural Networks (ANNs)**: Achieved over 99.50% success in predicting primary user presence.
+  - **Cooperative Detection**: Combines energy detectors with ANNs for improved decision-making.
+  - **Fuzzy Logic System**: Adapts detection algorithms to specific spectrum scenarios.
+- - **Key Concepts**: Spectrum handover is essential for minimizing interference to primary users (PUs) by ensuring channels are vacant when PUs arrive.
+- **Strategies**:
+  - **Non-handover**: Secondary users (SUs) wait for PUs to leave, limiting transmission time.
+  - **Pure Proactive**: Predicts PU arrival and seeks idle channels based on traffic patterns.
+  - **Pure Reactive**: Senses and switches to unused channels after PU detection.
+  - **Hybrid**: Combines proactive sensing and reactive handover, reducing delays but may require additional sensing.
+- **Machine Learning (ML) Approaches**:
+  - Multi-agent systems for optimal spectrum migration (97% utilization).
+  - Hidden Markov Model (HMM) for improved detection accuracy.
+  - Spectrum Particle Swarm Optimization (SpecPSO) for dynamic handover management using database training.
+- - A comprehensive CR simulation program must integrate all abstraction levels, from physical layers to protocols and routing.
+- Suggested tools include:
+  - **GNU Radio**: Open-source software for simulating radio transmissions using flow graphs; supports C++ and Python for custom block development.
+  - **CogWave**: Designs CR waveforms with various modulation systems; allows real-time reconfiguration and communication with SDR hardware.
+  - **Omnet++**: C++ component-based simulator for CR networks; features a modular architecture and integrates with INET for protocols and routing.
+  - **ns-3**: Discrete-event simulation environment for network research; supports various protocols and has been used for spectrum handover and channel sharing.
+- Custom simulators can be built using languages like Java, C++, Python, and Julia, but complexity often makes this impractical.
+- - **Spectrum Mobility**: A feature allowing Secondary Users (SUs) to vacate a channel when a Primary User (PU) resumes transmission.
+- **Challenges**: High mobility of UAVs complicates network protocols, necessitating tailored CR-based transport protocols.
+- **Spectrum Handover**: Critical for UAVs to avoid disruption; involves monitoring the spectrum and switching to a backup channel upon detecting a PU.
+- **Handover Strategies**: Can be proactive (searching for backup channels during assessment) or reactive (responding to channel disruptions).
+- **Performance Factors**: Energy consumption, packet loss, and delay are significant during handovers; latency impacts real-time applications.
+- **Example**: A handover process may require more time slots due to PU interference, leading to unnecessary costs.
+
+
+## 5. Developing a Simple and Low-Cost CR-Based UAV Testbed
+
+### Section Summary:
+The integration of Cognitive Radio (CR) into Unmanned Aerial Vehicles (UAVs) faces significant challenges, primarily due to high energy consumption and weight considerations. For instance, the USRP B200 consumes 4.1 Wh, while the DJI Phantom 4 has an 81.3 Wh battery, limiting flight time to 28 minutes. To address energy efficiency, miniaturized software-defined radio (SDR) devices like Hope's RF RFM22B can reduce consumption to 0.3 Wh, albeit with a restricted frequency range of 433-915 MHz. A CR platform was developed using a Raspberry Pi 3 and RTL SDR 820T2, a low-cost USB SDR receiver covering 30 MHz to 1.8 GHz, integrated with the Parrot AR.Drone 2.0 for testing. Outdoor experiments included a jamming attack at 432 MHz, demonstrating the UAV's ability to autonomously switch to a backup frequency of 440 MHz. Data collected during these tests highlighted the effectiveness of frequency switching, and a simple reactive algorithm was employed, suggesting that proactive algorithms and machine learning could further enhance performance.
+
+### Chunk Summaries:
+- - **Energy Consumption Challenge**: Integrating Cognitive Radio (CR) into UAVs is hindered by high energy consumption; USRP B200 consumes 4.1 Wh, while DJI Phantom 4 has an 81.3 Wh battery for 28 min flight time.
+- **Miniaturized SDR Devices**: Using devices like Hope's RF RFM22B can reduce energy use to 0.3 Wh but limits coverage (from 70 MHz-6 GHz to 433-915 GHz).
+- **Weight Considerations**: Phantom 4 weighs 1380 g, USRP B200 350 g, and RFM22B only 1.8 g; added weight affects UAV capacity and energy consumption.
+- **Transmission Distance Limitations**: Unclear maximum transmission distances for USRP and Hope's SDRs may restrict CR integration in UAV swarms; signal amplifiers could help but add weight, reducing flight time.
+- - Developed a Cognitive Radio (CR) platform using a Raspberry Pi 3 and RTL SDR 820T2 for integration with a UAV.
+- RTL SDR 820T2 is a low-cost USB software-defined radio (SDR) receiver, covering 30 MHz to 1.8 GHz, suitable for CR experiments focused on data reception.
+- Integrated with Parrot AR.Drone 2.0, a commercial UAV, to test CR platform suitability for mini-UAVs.
+- Adapted the CR platform to Ubuntu Mate for better software compatibility and efficiency.
+- Utilized RLTSDRScanner, an open-source Python tool for frequency scanning.
+- Emphasized outdoor deployment for accurate radio data collection, avoiding indoor interference.
+- - **Experiment Overview**: Conducted a jamming attack on a CR-based UAV prototype outdoors to test frequency detection and switching.
+- **Technical Method**: Used a jammer to disrupt the 432 MHz frequency; the UAV autonomously switched to a backup frequency of 440 MHz upon detecting high signal levels.
+- **Isolation**: Experiment was isolated to minimize interference from other primary users (PUs) and secondary users (SUs), with a noise threshold set at -40 dB.
+- **Data Collection**: Collected data during the jamming attack to analyze frequency discrepancies, highlighting the effectiveness of switching channels.
+- **Algorithm**: Employed a simple reactive algorithm; suggested that proactive algorithms and machine learning could enhance performance based on collected data.
+
+
+## 6. State-of-the-Art of CR-Based UAVs
+
+### Section Summary:
+The section reviews the state-of-the-art in Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs), highlighting a study conducted in November 2020 that evaluated 520 publications from four digital libraries, ultimately narrowing down to 64 relevant articles. The review emphasizes the limited integration of CR with UAV technology, as indicated by a keyword mapping analysis revealing a strong connection between UAV and Software-Defined Radio (SDR) keywords, but a notable lack of links to CR-related keywords. The evaluation criteria for the selected publications included theoretical analysis, practical results, and the involvement of real SDR and CR-based UAVs. Results are summarized in Table 2, which categorizes the contributions of various authors, including notable work by Sklivanitis et al., who conducted the first real experiments with CR-based UAVs. The findings underscore the importance of CR technology in enhancing UAV communication efficiency and suggest a growing interest in this research area, particularly from 2013 to 2020, with a notable spike in publications in 2020.
+
+### Chunk Summaries:
+- - Review conducted in November 2020 focused on UAVs and their relation to Software Defined Radio (SDR) and Cognitive Radio (CR).
+- Objective: Identify the state-of-the-art of CR-based UAVs, noting that SDR-based UAVs are considered a regression in this context.
+- Evaluated 520 publications from four digital libraries.
+- Majority of articles were marginally relevant, leading to a final dataset of 64 articles after applying exclusion criteria.
+- - Excluded non-English publications due to analysis limitations.
+- Excluded papers that are not downloadable online.
+- Focused on publications related to Cognitive Radio (CR), Software-Defined Radio (SDR), and Unmanned Aerial Vehicles (UAVs).
+- Excluded research on CR or SDR applications outside UAV wireless communication.
+- Figure 11 illustrates a growing interest in CR-based UAV research over recent years.
+- Notably, 2020 showed a high number of publications despite being evaluated only until November.
+- Key terms: Cognitive Radio (CR), Software-Defined Radio (SDR), Unmanned Aerial Vehicles (UAVs), ad hoc networks.
+- - The document reviews publications related to cognitive radio (CR), software-defined radio (SDR), and unmanned aerial vehicles (UAVs).
+- A keyword mapping analysis of 64 articles identified 34 keywords, highlighting strong connections between UAV and SDR keywords.
+- There is a notable lack of links between CR-related keywords and UAVs, indicating limited research on integrating CR with UAV technology.
+- The analysis covers publications from 2013 to 2020, with a focus on trends and keyword occurrences in the literature.
+- - **Objective**: Evaluate the relevance of selected publications to the field of Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs).
+- **Evaluation Criteria**:
+  1. Theoretical analysis (Q1)
+  2. Practical results (Q2)
+  3. Involvement of real Software Defined Radio (SDR)-based UAV (Q3)
+  4. Focus on CR-based UAVs (Q4)
+  5. Involvement of real CR-based UAV (Q5)
+- **Methodology**: Each publication is assessed for the presence of these aspects, marked as 'yes' or 'no'.
+- **Data Presentation**: Results are summarized in Table 2, including publication year and aspect analysis.
+- - Focus on aircraft control for autonomous aerial vehicles.
+- Discusses the long-term evolution of software radio technologies.
+- Table 2 summarizes reviewed publications, indicating explored topics with a gray fill for 'yes' responses across columns Q1 to Q5.
+- Highlights the importance of cognitive radio (CR) in enhancing UAV capabilities.
+- Emphasizes the integration of advanced communication methods in UAV operations.
+- - The document lists various publications related to CR-based UAVs, indicating a comprehensive review of the state-of-the-art in this field.
+- Each entry includes authors and a reference number, suggesting a structured citation format.
+- No specific technical methods, approaches, or definitions are provided in the text.
+- The focus appears to be on cataloging contributions from multiple authors, which may serve as a resource for further research in UAV technology.
+- The section is part of a larger discussion on advancements in UAVs, particularly those utilizing cognitive radio (CR) technology.
+- - The section discusses the state-of-the-art in Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs).
+- It likely includes a table (Table 2) summarizing key advancements or comparisons in CR technology applied to UAVs.
+- CR technology enables dynamic spectrum access, improving communication efficiency for UAVs.
+- Important examples may illustrate specific UAV applications or case studies utilizing CR methods.
+- Definitions of CR and UAVs may be provided to clarify their roles in enhancing aerial communication systems.
+- - The document lists various publications related to the state-of-the-art in Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs).
+- Each entry includes the authors and a ranking system (Q1 to Q5), indicating the quality or impact of the publication.
+- Notable authors include Che et al., Nie et al., and Zhao et al., among others.
+- The section emphasizes the importance of these studies in advancing CR technology for UAV applications.
+- The rankings suggest a competitive landscape in UAV research, highlighting the significance of peer-reviewed contributions.
+- - Two main groups of research on UAVs:
+  - SDR-based UAV applications.
+  - Integration of Cognitive Radio (CR) technology with UAVs, primarily through theoretical analysis and simulations.
+
+- Notable work by Sklivanitis et al.:
+  - Developed and validated a CR platform for UAVs via real indoor and outdoor experiments.
+  - Experiment involved on-ground CR nodes interacting with a CR-based UAV.
+  - Demonstrated optimization of wireless networks under interference, enhancing throughput.
+
+- This study is recognized as the first real experiment involving CR-based UAVs in the literature.
+
+
+## 7. Challenges and Future Research Directions
+
+### Section Summary:
+In addressing the challenges and future research directions for UAV communication, several key areas require attention. First, effective channel white-space mapping is crucial for understanding spectrum band occupation patterns, which can significantly enhance predictions of Primary User (PU) arrivals and improve spectrum handover processes. While machine learning (ML) applications have shown promise in predicting PU arrivals, most studies have relied on simulated data; thus, the integration of real-world data is essential for advancing UAV operations. Additionally, current research often focuses on a limited number of channels, highlighting the need for broader channel range considerations to optimize UAV communication. Finally, the limitations of existing Software Defined Radio (SDR) devices, such as Hope's RF RFM22B, indicate that these devices may not adequately support the frequency range required for UAV applications. Further research is necessary to explore software adjustments and enhancements for effective SDR-UAV integration, ensuring robust communication capabilities in dynamic environments.
+
+### Chunk Summaries:
+- - **Channel White-Space Mapping**: Essential for understanding spectrum band occupation patterns and improving Primary User (PU) arrival predictions, which enhances spectrum handover.
+- **Machine Learning Applications**: Some studies have used ML algorithms for predicting PU arrivals, primarily relying on simulated data; real data is crucial for effective UAV integration.
+- **Channel Range Consideration**: Existing studies often focus on a limited number of channels, while a broader range is preferable for UAV operations.
+- **SDR Device Challenges**: Current Software Defined Radio (SDR) devices, like Hope's RF RFM22B, may not meet the frequency range needs for UAV communication; further research is needed on software adjustments for SDR-UAV integration.
+
+
+## 8. Conclusions
+
+### Section Summary:
+In this section, we provide an overview of Cognitive Radio (CR)-based Unmanned Aerial Vehicles (UAVs), detailing the necessary hardware and software requirements for their effective operation. We discuss the initial integration steps of CR with UAVs and review current CR communication technologies applicable to UAVs. However, several unresolved issues remain, particularly concerning the impact of CR on UAV energy consumption and the effects of UAV mobility on spectrum mobility and sharing. To address these challenges, we propose future work focused on channel occupation mapping for UAV flight paths and the prediction of Primary User (PU) arrivals through Machine Learning techniques applied to data collected by UAVs. Additionally, we emphasize the need for CR hardware and software specifically designed to meet the constraints of UAV operations. Finally, we note that data from the CR-based UAV testbed is publicly available online, facilitating further research and development in this area.
+
+### Chunk Summaries:
+- - Overview of Cognitive Radio (CR)-based UAVs, including hardware and software requirements.
+- Initial integration steps of CR with UAVs and a review of current CR communication technologies for UAVs.
+- Unresolved issues: impact of CR on UAV energy consumption and effects of UAV mobility on spectrum mobility and sharing.
+- Proposed future work: channel occupation mapping for UAV flight paths and prediction of Primary User (PU) arrivals using Machine Learning on UAV-collected data.
+- Need for CR hardware and software tailored to UAV constraints.
+- Data from the CR-based UAV testbed is publicly available online.
+
+
+## 9. References
+
+### Section Summary:
+This section discusses the integration of Unmanned Aerial Vehicles (UAVs) with the Internet of Things (IoT), highlighting the emergence of the "Internet of Flying Things" as an extension of IoT concepts. It emphasizes the importance of UAV-based IoT platforms, particularly in applications such as crowd surveillance. The section also addresses the challenges associated with cellular connectivity for UAVs, which are critical for ensuring reliable communication within these networks.
+
+To mitigate issues such as broadcast storms in Flying Ad-hoc Networks (FANETs), various techniques are explored, including the application of cryptography to enhance the effectiveness of broadcast storm mitigation algorithms. Additionally, the role of Cognitive Radio technology is examined, focusing on its potential to improve the reliability and security of UAV networks. The discussion is contextualized within the framework of 5G networks, which are pivotal in advancing IoT communication technologies and supporting the operational capabilities of UAVs.
+
+### Chunk Summaries:
+- - **Key Concepts**:
+  - Unmanned Aerial Vehicles (UAVs) and their integration with the Internet of Things (IoT).
+  - Broadcast storm mitigation techniques in Flying Ad-hoc Networks (FANETs).
+  - Cognitive Radio technology for enhancing UAV network reliability and security.
+
+- **Technical Methods**:
+  - Cryptography applied to broadcast storm mitigation algorithms.
+  - Use of cellular connectivity for UAVs and its associated challenges.
+
+- **Important Examples/Definitions**:
+  - "Internet of Flying Things" as an extension of IoT.
+  - UAV-based IoT platforms for applications like crowd surveillance.
+  - 5G networks' role in IoT communication technologies.
+
+
+## 10. Abbreviations
+
+### Section Summary:
+The section on abbreviations provides a comprehensive list of terms relevant to the manuscript, focusing on key concepts, technical methods, and definitions. Notable abbreviations include AERPAW (Aerial Experimentation and Research Platform for Advanced Wireless), B5G (Beyond 5G technologies), and IoFT (Internet of Flying Things). Key technical methods discussed involve Cognitive Radio (CR) for dynamic spectrum management, Dynamic Spectrum Access (DSA), and Machine Learning (ML) applications in wireless networks. Definitions include UAV (Unmanned Aerial Vehicle), UAS (Unmanned Aerial Systems), and QoS (Quality of Service). The section emphasizes the integration of Software Defined Radios (SDRs) with UAVs for applications such as traffic monitoring, disaster management, and public safety communications. It also highlights the importance of spectrum sensing and allocation in cognitive radio networks, utilizing advanced techniques like artificial neural networks and hidden Markov models for efficient communication and resource management in UAV operations. Overall, the section serves as a foundational reference for understanding the terminology and methodologies employed throughout the manuscript.
+
+### Chunk Summaries:
+- - The section lists abbreviations used throughout the manuscript.
+- No specific technical methods, arguments, or examples are provided in the text.
+- The focus is solely on the identification of abbreviations relevant to the document.
+- - **Key Concepts:**
+  - AERPAW: Aerial Experimentation and Research Platform for Advanced Wireless.
+  - B5G: Beyond 5G technologies.
+  - IoFT: Internet of Flying Things, integrating UAVs into IoT.
+
+- **Technical Methods:**
+  - CR: Cognitive Radio for dynamic spectrum management.
+  - DSA: Dynamic Spectrum Access to optimize frequency use.
+  - ML: Machine Learning applications in wireless networks.
+  - SpecPSO: Spectrum Particle Swarm Optimization for resource allocation.
+
+- **Definitions:**
+  - UAV: Unmanned Aerial Vehicle.
+  - UAS: Unmanned Aerial Systems.
+  - QoS: Quality of Service metrics.
+  - URLLC: Ultra-Reliable and Low Latency communication standards.
+- - **Key Concepts**:
+  - Smart cities and their integrative frameworks.
+  - Software-defined radios (SDRs) for unmanned aerial systems (UAS).
+  - Cognitive radio networks for aeronautical communications.
+
+- **Technical Methods**:
+  - Energy detection and hidden Markov models for primary user arrival prediction.
+  - Use of SDRs as cognitive relays to mitigate terrestrial interference.
+
+- **Important Examples**:
+  - DJI and other platforms like Raspberry Pi and BeagleBoard for UAS development.
+  - Applications in agriculture, including crop monitoring and wildfire monitoring using UAVs.
+  - Studies on spectrum handoff and energy-efficient transmission in cognitive radio networks.
+- - **Key Concepts**:
+  - UAVs (Unmanned Aerial Vehicles) are utilized for traffic monitoring and disaster management.
+  - Cognitive Radio Networks enhance communication capabilities for UAVs, especially in emergency scenarios.
+
+- **Technical Methods**:
+  - Advanced Wireless Sensor Networks (WSNs) for border patrol and disaster response.
+  - Spectrum sensing techniques for cognitive radio systems, including energy detection and matched filtering.
+
+- **Important Examples**:
+  - "BorderSense" for border patrol.
+  - Multi-UAV systems for natural disaster management.
+  - Civil UAV path planning algorithms that integrate with cellular networks.
+- - **Key Concepts**: Spectrum sensing and allocation in cognitive radio networks; importance of machine learning and neural networks for signal detection; fuzzy logic for spectrum availability assessment.
+- **Technical Methods**: Use of artificial neural networks for cooperative spectrum sensing; hidden Markov models for spectrum handoff; multi-agent systems for negotiation in mobile networks.
+- **Examples**:
+  - GNU Radio and CogWave for cognitive radio design.
+  - OMNeT++ and NS-3 as discrete-event network simulators.
+  - Power control schemes and adaptive handoff strategies in cognitive radio networks.
+- **Surveys and Reviews**: Comprehensive surveys on spectrum sensing advancements and challenges in cognitive radio networks.
+- - **Key Concepts**: Focus on cognitive radio networks, spectrum handoff, and UAV applications.
+- **Technical Methods**:
+  - Delay-constrained optimal transmission with proactive spectrum handoff.
+  - Collaborative compressive spectrum sensing in UAV environments.
+  - Use of software-defined radio for various UAV applications.
+- **Important Examples**:
+  - MM-UAV (Mobile Manipulating UAV) for enhanced functionality.
+  - UAV-based GSM networks for public safety communications.
+  - Energy-efficient power allocation strategies for UAV cognitive radio systems.
+- **Definitions**: Cognitive radio networks allow dynamic spectrum access, improving communication efficiency in UAV operations.
+- - **Key Concepts**:
+  - Wideband radio design using Software Defined Radio (SDR) for avionic applications.
+  - Energy-efficient management of UAVs in cognitive radio systems.
+  - Low altitude UAV propagation channel modeling.
+
+- **Technical Methods**:
+  - Joint trajectory and power control for cognitive UAV communication.
+  - Spectrum sensing optimization in UAV-based cognitive radio.
+  - Jamming of UAV remote control systems using SDR.
+
+- **Important Examples**:
+  - ASTRO: Autonomous, sensing, and tetherless networked drones.
+  - UAV-RT: SDR-based aerial platform for wildlife tracking.
+  - Hybrid self-organized clustering for drone-based cognitive IoT.
+- - **Key Concepts**: Integration of Software Defined Radio (SDR) with Unmanned Aerial Systems (UAS) for applications like malicious Wi-Fi hotspot detection and search and rescue operations.
+- **Technical Methods**:
+  - Cognitive UAV networks for resilient connectivity and spectrum sharing.
+  - Distributed cooperative spectrum sensing using max-min distance clustering.
+  - Adaptive error control frameworks for multihop cognitive radio UAVs.
+- **Important Examples**:
+  - UAVs acting as GSM base stations.
+  - Experimental demonstration of distributed beamforming by UAV swarms.
+  - New spectrum prediction methods for UAV communications.
+- **Definitions**: Cognitive UAVs utilize adaptive techniques for efficient communication and network recovery in disaster scenarios.
+- - **Key Concepts**:
+  - Spectrum occupancy statistics and prediction are crucial for cognitive radio networks.
+  - Learning spectrum behavior can enhance cognitive radio performance.
+
+- **Technical Methods**:
+  - Time series models for analyzing spectrum occupancy (Wang & Salous, 2011).
+  - Artificial Neural Networks for spectrum behavior learning (Yin et al., 2011).
+  - Partial periodic pattern mining for predicting wireless spectrum occupancy (Huang et al., 2012).
+  - Prediction approaches to reduce handoff in cognitive radio networks (Soleimani et al., 2013).
+
+- **Important Examples**:
+  - Various conferences and proceedings highlight advancements in cognitive radio technologies and methodologies.
+
+---

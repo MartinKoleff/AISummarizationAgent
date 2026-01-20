@@ -1,0 +1,98 @@
+By Phil Muncaster•3 December 2024|
+
+<!-- image -->
+
+## 0. Quantum Is Coming: Here's What the Data Protection Regulator Says
+
+<!-- image -->
+
+A new technological development is coming in the ongoing arms race between network defenders and their adversaries, which could dramatically disrupt the current landscape. When fully functioning quantum computers finally begin to emerge, the encryption on which most of the digital world relies could be broken. That has enormous implications for data protection, which is why the UK regulator, the Information Commissioner's Office (ICO), has released new guidance for organisations.
+
+The message is clear. It's time to start identifying and addressing quantumrelated risks as part of data protection compliance programmes.
+
+## 1. What Will Quantum Computing Mean?
+
+Governments and private investors worldwide are spending tens of billions to fund quantum computing research. It's easy to see why: the scientific and mathematical breakthroughs it promises are mind-blowing. Not without reason has the significance of quantum computing been compared to the harnessing of electricity.
+
+Quantum computing is based on the theory of quantum mechanics, pioneered in work by Albert Einstein that won him the Nobel Prize. To the untrained eye, it seems to defy logic. Quantum particles, or qubits, don't behave according to the traditional rules of physics. They do strange things like existing in two places simultaneously and travel forwards or backwards in time.
+
+While today's computers process and store information in zeros and ones, quantum computers use qubits, which can be a zero and a one at the same time. This radically reduces the time it takes to process data, calculate, and solve problems.
+
+According to the ICO, there are several potential use cases for the technology, including:
+
+1. A new generation of quantum sensors and advanced quantum timing technologies to be used in medical diagnostics, urban infrastructure and environmental resource management, climate change planning, and surveillance and jamming-resistant navigation
+2. Quantum-enhanced imaging to detect people and objects around corners or behind walls, or more accurately identify molecules in the body.
+3. A new and potentially 'unhackable' method for securely sharing cryptographic keys, known as quantum key distribution (QKD)
+
+## 2. Decrypting the Internet
+
+However, the most concerning potential use case of quantum is its ability to solve the complex mathematical problems on which modern asymmetric encryption (public key cryptography) is based. That could one day give hostile states or well-funded cybercrime groups the ability to unmask everything from encrypted e-commerce and online communications to digital banking data. The implications for organisations that use asymmetric encryption to protect
+
+customer data and sensitive IP are obvious.
+
+In fact, there are concerns that bad actors may already be harvesting encrypted data with a view to decrypting it in the future in so-called 'store now, decrypt later' (SNDL) attacks. That's why efforts are accelerating to find post-quantum algorithms (PQAs) that will resist quantum-driven decryption.
+
+Things are certainly accelerating. In an approach backed by the UK's National Cyber Security Centre (NCSC) and the US National Institute of Standards and Technology (NIST), they released the first three post-quantum cryptography (PQC) standards in August of this year. The US has already set objectives for the public sector to transition to quantum secure systems by 2035, while the UK government has introduced mitigationsfor critical services and set out technical guidance and expectations for large organisations and system owners. The European Commission has called on member states to develop a roadmap while major tech companies are exploring quantum-safe systems.
+
+## 3. The ICO Wants Crypto Agility
+
+So where does that leave the majority of UK organisations? The current NIS regulations (soon to be updated by the Cyber Security and Resilience Bill) cover cloud services and e-commerce providers, organisations that provide digital identity or authentication services, and internet and telecom providers. They must notify the ICO either of a personal data breach (GDPR) or a NISrelated security incident if:
+
+1. They discovered an SNDL attack that 'substantially affected their service or led to the disclosure of personal information.'
+2. They made a mistake in implementing PQC, which exposed personal information and posed a risk to people's rights and freedoms.
+
+All other organisations have obligations under the GDPR to secure personal data 'using appropriate technical and organisational measures' that align with the risk of processing and consider the state of the art. According to the ICO, this means they: 'should consider identifying and addressing quantum risks as part of their existing legal obligations to adapt to new and emerging cyber threats to personal information.'
+
+What does that mean in practice? As always, the ICO says that - under the Data Protection Act 2018 and GDPR - organisations must determine what technical measures they need to ensure the 'appropriate level of security'. But there is a further hint. The regulator's own guidance on encryption urges organisations to be 'crypto agile'. This means keeping encryption use under regular review and being alert to new updates and possible vulnerabilities.
+
+'New standards have been developed and, at some stage in the next 10 years, PQC is likely to become an accepted and widely implemented norm in the future state of the art,' it adds.
+
+## 4. A Checklist for Compliance
+
+Thus, most organisations should continue to protect personal data in line with encryption best practices and standards and report any breaches or leaks, including SNDL and any incidents caused by mistakes in implementing PQC. The ICO adds that they should proactively:
+
+1. Start considering risk exposure 'in the immediate and near future,' including identifying high-risk information and at-risk cryptography and systems.
+2. Keep abreast of evolving international crypto standards and NCSC guidance, as per NIS and UK GDPR.
+3. If they are considering implementing QKD or other quantum-secure tech in addition to PQC, they should consider completing a data protection impact assessment (DPIA). This can help assess whether rights and freedoms associated with personal information may be at risk and document what measures they are taking to address these risks.
+4. Continue to mitigate 'wide-ranging, short- and medium-term' cyber risks unrelated to quantum computing, following essential cyber hygiene best practices for data protection.
+
+It will be years before quantum computing capable of cracking asymmetric encryption appears. But that's no reason for complacency. It's better to assess the risks and plan for the future today than be forced into making hasty (and potentially expensive) decisions tomorrow.
+
+## 5. Quantum Threats and How to Protect Your Data
+
+Quantum computing brings both opportunities for advancement and significant security challenges. Recent progress has sparked discussions, but current capabilities are still far from threatening encryption standards like 2048-bit RSA. Despite media hype suggesting potential for "cracking military-grade encryption," experts clarify that these achievements neither target nor compromise robust methods like AES, TLS, or other military-grade algorithms. While noteworthy, these developments are not cause for immediate alarm. However, advancements in post-quantum cryptography are crucial to counter future quantum threats. It is essential to understand the risks posed by quantum computing, as future advancements could compromise today's encrypted data, opening new opportunities for threat actors. This article explores these threats, expected timelines, and steps organizations can take to prepare for a future where quantum decryption becomes a reality.
+
+## 6. What is quantum computing?
+
+Traditional computers rely on binary bits-either 0 or 1-to process data. Quantum computers use quantum bits, or qubits, which can exist in multiple states simultaneously due to a phenomenon called superposition. This allows quantum computers to perform complex calculations at speeds unimaginable for classical computers. To put things into perspective, Google claimed that its quantum system performed a complicated calculation within seconds which otherwise would have taken 10,000 years to compute by today's computing systems.
+
+Quantum computing can rapidly process large datasets, benefiting fields like AI and machine learning, but it also poses a risk to current encryption by potentially decrypting secure data.
+
+## 7. The threat to modern encryption
+
+In December 2022, a team of Chinese researchers claimed to have developed a quantum algorithm capable of factoring large integers used in RSA encryption. They suggested that a 372-qubit quantum computer could break 2048-bit RSA encryption. While experts expressed skepticism, this underscores the urgency of transitioning to quantum-resistant methods to safeguard data. A primary concern with quantum computing is its ability to break encryption standards essential to online communication, financial transactions, and secure government data. Asymmetric encryption, in particular, is vulnerable to quantum decryption due to quantum computers' capacity to solve complex mathematical problems exponentially faster than classical computers. Attackers are intercepting and storing encrypted internet traffic in anticipation of future quantum decryption-a practice known as "store now, decrypt later." This approach poses a significant threat, as sensitive information transmitted today could be decrypted in the future. For example, in the financial sector, if a quantum computer breaks encryption on data in transit, a threat actor could access confidential information, resulting in severe financial and reputational damage.
+
+## 8. Current efforts to address quantum threats
+
+Recognizing these risks, organizations and governments are developing quantumresistant cryptographic methods. The U.S. National Institute of Standards and Technology (NIST) is leading efforts to create new standards to withstand quantum threats. For general encryption, NIST has chosen CRYSTALS-Kyber, which offers small encryption keys and high speed, making it highly efficient for secure data communications.
+
+1. CRYSTALS-Dilithium: Chosen for digital signatures due to its high efficiency and robustness.
+2. FALCON: Suitable for digital signatures requiring smaller signatures, offering a balance between security and signature size.
+3. SPHINCS+: Provides a backup option for digital signatures, using a different mathematical approach to enhance diversity and ensure long-term security. Companies like Apple have begun implementing these measures. For instance, iMessage has integrated Kyber-based post-quantum cryptography (PQC) to protect future communications. However, adopting quantumresistant encryption requires significant resources, updates to infrastructure, and collaboration with partners, which needs to be wellplanned.
+
+## 9. Preparing for a quantum future: steps for organizations
+
+1. Engage with manufacturers and third parties: Collaborate with vendors and partners to implement PQC solutions for essential services. For example, Palo Alto Networks has integrated PQC into its VPNs and next-generation firewalls to protect data in transit against quantum threats.
+2. Ensure quantum-ready hardware: Require that new infrastructure device purchases, such as routers and firewalls, have quantumresistant or upgradable firmware. Static firmware means that hardware must be replaced every time there is a security issue, which can be costly and inefficient. These purchases are often part of scheduled network maintenance, making it a cost-effective step toward future-proofing the organization.
+3. Implement Defense in Depth: Use a multilayered approach to security by combining PQC with other measures like strong access controls, network segmentation, and intrusion detection systems. This ensures that even if one layer is compromised, additional defenses can mitigate the threat.
+4. Adopt hybrid cryptographic approaches: Combine classical cryptography with quantum-resistant cryptography for added protection. Hybrid approaches leverage the strengths of both traditional and post-quantum algorithms, creating a robust defense. For instance, encrypting sensitive data with AES for efficiency, and then encrypting the AES key with CRYSTALS-Kyber, provides duallayer security. If vulnerabilities are discovered in either classical or quantum-resistant methods, the additional layer of encryption still protects the data.
+5. Establish a quantum-ready supply chain and stay informed: Form cooperative networks with data-sharing partners to transition smoothly and avoid security gaps. Stay informed by participating in conferences, reading relevant research papers, and following NIST's latest PQC guidelines to ensure preparedness.
+6. Educate senior leadership: Educate senior leadership about the upcoming security risks of quantum computing. It is essential to have their buy-in before convincing the rest of the organization of the support needed to make systems more resilient.
+
+## 10. Securing data in the quantum age
+
+Quantum computing offers transformative advancements but also brings significant security challenges. Organizations must adopt proactive strategies now to protect data from future quantum threats. Reviewing NIST's quantum-resistant cryptographic standards can help future-proof data against quantum decryption. In addition to using PQC algorithms, integrating quantum key distribution
+
+(QKD) can further enhance security by making encryption keys more difficult to intercept. Although QKD alone isn't sufficient, combining it with PQC creates an additional layer of protection, requiring attackers to overcome both encryption and key distribution. Collaborating with vendors to integrate PQC into relevant tools and servicessuch as firewalls, VPNs, and secure communication platforms-can facilitate a smoother transition and reduce costs, especially since technologies like QKD can be resource-intensive. Tools and controls that handle/touch data in transit should be prioritized, as they will be the low-hanging fruit when quantum systems capable of breaking today's encryption become a reality. By adopting quantumresistant standards, implementing a defense-in-depth strategy, educating senior leadership, and leveraging hybrid cryptographic methods, organizations can protect their valuable data assets and be better prepared for the inevitable rise of quantum computing.
+
+## Tags: Data Security , Encryption / DLP , Quantum Threats

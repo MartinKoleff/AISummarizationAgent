@@ -1,0 +1,68 @@
+{
+  "slides": [
+    {
+      "title": "Quantum Computing Threats",
+      "content": "Quantum computing poses significant risks to existing encryption methods, particularly asymmetric encryption, leading to unauthorized data access. Organizations must proactively identify and mitigate quantum-related vulnerabilities in their data protection frameworks."
+    },
+    {
+      "title": "Impact of Quantum Mechanics",
+      "content": "Quantum computing leverages qubits for simultaneous state existence and improved data processing speeds, revolutionizing fields like medical diagnostics and secure communication through quantum key distribution (QKD), enhancing data integrity and confidentiality."
+    },
+    {
+      "title": "SNDL Attack Risks and Post-Quantum Cryptography",
+      "content": "The rise of 'store now, decrypt later' (SNDL) attacks exposes current encryption systems to future quantum capabilities. Organizations must develop post-quantum algorithms (PQAs) and adapt encryption practices to address these vulnerabilities, with initiatives from the UK's NCSC and US NIST establishing post-quantum cryptography (PQC) standards."
+    },
+    {
+      "title": "ICO's Crypto Agility Mandate",
+      "content": "The ICO mandates UK organizations to report significant security incidents related to SNDL attacks and PQC errors, emphasizing 'crypto agility' to regularly adapt encryption practices against new vulnerabilities."
+    },
+    {
+      "title": "Compliance and Risk Assessment",
+      "content": "Organizations must adhere to encryption best practices, report data breaches, and conduct Data Protection Impact Assessments (DPIAs) when integrating quantum technologies to ensure compliance with regulations like GDPR."
+    },
+    {
+      "title": "Current Encryption Resilience and Future Risks",
+      "content": "Current quantum capabilities do not immediately threaten established encryption standards like 2048-bit RSA or AES, but organizations must prepare for future risks by advancing post-quantum cryptography."
+    },
+    {
+      "title": "NIST's Quantum Standards Initiative",
+      "content": "NIST is developing quantum-resistant standards, having selected specific algorithms for encryption and digital signatures. Organizations are encouraged to adopt these standards to enhance security against quantum threats."
+    },
+    {
+      "title": "Proactive Risk Management",
+      "content": "Proactive risk assessment is critical for organizations to prevent hasty decisions in response to quantum advancements, requiring continuous monitoring of international cryptographic standards."
+    },
+    {
+      "title": "Quantum Key Distribution Benefits",
+      "content": "Quantum Key Distribution (QKD) ensures data integrity and confidentiality in secure communication, vital for future-proofing data security alongside post-quantum cryptography."
+    },
+    {
+      "title": "Emerging Quantum Technologies",
+      "content": "The integration of advanced quantum technologies promises enhancements across various industries, necessitating organizations to stay informed about developments and manage associated risks."
+    },
+    {
+      "title": "Cyber Security Landscape Evolution",
+      "content": "The rise of quantum computing is reshaping the cyber security landscape, requiring organizations to adapt their data protection strategies to effectively manage emerging threats."
+    },
+    {
+      "title": "Long-Term Data Security Strategies",
+      "content": "Organizations must develop long-term strategies to address quantum computing impacts on data security, including investing in quantum-resistant technologies and educating leadership on emerging threats."
+    },
+    {
+      "title": "International Collaboration for Security",
+      "content": "Collaboration among international bodies is crucial for establishing robust post-quantum cryptography standards, enhancing global data protection efforts against quantum threats."
+    },
+    {
+      "title": "Quantum Computing's Dual Nature",
+      "content": "Quantum computing presents both opportunities for advancements and significant security challenges, particularly in encryption, requiring organizations to balance these aspects."
+    },
+    {
+      "title": "Building Resilience Against Quantum Threats",
+      "content": "Building resilience involves adopting a multi-faceted approach to data protection, integrating advanced technologies, and adhering to evolving standards to safeguard against quantum threats."
+    },
+    {
+      "title": "Navigating the Quantum Landscape",
+      "content": "Organizations must stay informed about technological advancements in quantum computing and their implications for data security to facilitate better risk management and compliance."
+    }
+  ]
+}

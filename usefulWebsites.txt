@@ -1,0 +1,18 @@
+https://platform.openai.com/settings/organization/usage - openai api token usage
+https://www.youtube.com/watch?v=yF9kGESAi3M - messages, prompts, chains, rag, agents course
+https://www.youtube.com/watch?v=bTMPwUgLZf0 - basic ai agent course
+https://www.youtube.com/watch?v=E4l91XKQSgw - ollama llm agent course
+https://www.youtube.com/watch?v=xekw62yQu14 - firecrawl, langgraph and langchain agent course
+https://tools.eq4c.com/4-llm-prompt-patterns-that-turned-my-ai-from-basic-assistant-to-expert-collaborator/
+https://www.reddit.com/r/AI_Agents/comments/1jviqm9/prompt_design_techniques_for_ai_agents/
+https://fastapi.tiangolo.com/#interactive-api-docs - fast api docs
+https://docs.langchain.com/oss/javascript/langchain/messages - langchain messages docs
+https://python-poetry.org - poetry dependency tool
+https://github.com/techwithtim/PythonAIAgentFromScratch/blob/main/main.py - basic ai agent code
+https://github.com/bhancockio/langchain-crash-course/blob/main/3_chains/5_chains_branching.py - messages, prompts, chains, rag, agents course code
+https://console.firebase.google.com/u/0/project/langchain-course-learning/firestore/databases/-default-/data/~2Fchat_history~2Ftest_session - firebase database
+https://www.firecrawl.dev - firecrawl
+https://www.gutenberg.org/ebooks/1112 - .txt books
+https://www.trychroma.com - chroma vector DB
+https://docling-project.github.io/docling/usage/ - PDF parser
+https://pypi.org/project/onnxruntime-gpu/#description - Python lib version checker

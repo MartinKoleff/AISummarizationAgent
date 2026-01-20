@@ -1,0 +1,12 @@
+wikipedia
+langchain
+langchain-chroma
+langchain-core
+langchain-openai
+langchain-anthropic
+python-dotenv
+pydantic
+duckduckgo-search
+google-cloud
+langchain-google-firestore
+docling

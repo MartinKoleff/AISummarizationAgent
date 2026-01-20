@@ -1,0 +1,116 @@
+brew install uv
+uv
+cd agent1
+uv init .
+uv add langchain-openai langgraph python-dotenv langchain-mcp-adapters
+brew install python
+python --version
+brew install mcp
+pip install mcp
+uv run main.py
+pip install langchain_mcp_adapters
+pip install langgraph
+pip install langchain_openai
+which npx
+brew install node
+npx
+----------------
+pip3 install -r requirements.txt //Install dependencies for virtual environment
+pip install -r requirements.txt //Not working for me...
+pip show langchain-core langchain-openai //Show dependency version
+python3 -m venv venv //Extract dependencies to virtual environment
+python -m venv venv //For Windows machine
+source ./venv/bin/activate //Activate virtual environment
+pip show urllib3 //Show dependency version
+pip install urllib3=1.26.15 //Install dependency with specific version
+python main.py //Run main.py
+pipx install poetry  //Install poetry
+pipx ensurepath //Add to PATH?
+
+pip freeze > dependencyVersions.txt //Generates a file with all current interceptor versions of libs
+pip install --upgrade pip //Update pip
+exec $SHELL //restart shell
+exec zsh //restart shell?
+
+# Downgrading python interceptor version / creating new one?
+pip install "cython<3.0.0" && pip install --no-build-isolation pyyaml==5.4.1
+echo 'Cython < 3.0' > /tmp/constraint.txt
+PIP_CONSTRAINT=/tmp/constraint.txt pip wheel PyYAML==5.4.1
+pip install 'PyYAML==6.0.1'
+echo "Cython<3" > cython_constraint.txt
+PIP_CONSTRAINT=cython_constraint.txt pip install "ai-core-sdk[aicore-content]"
+
+pyenv deactivate
+rm -rf .venv //delete venv
+
+brew update
+brew install pyenv pyenv-virtualenv
+pyenv install 3.12.10
+pyenv virtualenv 3.12.10 summerise-agent
+pyenv activate summerise-agent
+
+pip install -r requirementsV4.txt
+python --version //Check python version
+which python //Python interceptor location
+
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+
+# Initialize pyenv
+eval "$(pyenv init --path)"
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+-----------GCloud firebase-----------
+./google-cloud-sdk/bin/gcloud init #need admin permission to add to $PATH so use the long address...
+./google-cloud-sdk/install.sh #from Downloads
+./google-cloud-sdk/bin/gcloud auth application-default login
+
+---------Steps when creating a new Python project---------
+# Create virtual environment
+python3 -m venv venv
+
+# Activate it
+source venv/bin/activate      # macOS/Linux
+venv\Scripts\activate         # Windows
+
+# Install dependencies
+pip3 install -r requirements.txt
+
+# when ide uses another python venv than the terminal one and there are missing dependencies
+source /Users/I824613620/PycharmProjects/AIAgentPlayground/summerise_agent/venv/bin/activate
+pip install -r requirements.txt
+
+---------Common problems---------
+1. langchain.schema library got split to langchain_core in newer version!\
+- langchain-community is deprecated
+2. Use Python 3.13+ (might not be always true)
+3. Don't use Pyhon 3.14 because langchain is not yet adapted to it
+- langchain-chroma relies on chromadb lib and it relies on onnxruntime lib
+- langchain libs above 1.0 need all to be >= 1.0 (most cases)
+- langchain libs under 1.0 (v0.3.0 example) need all to be < 1.0
+
+4. Failed to activate virtualenv.
+- Perhaps pyenv-virtualenv has not been loaded into your shell properly.
+- Please restart current shell and try again.
+To fix:
+
+export PYENV_ROOT="$HOME/.pyenv"
+export PATH="$PYENV_ROOT/bin:$PATH"
+
+# Initialize pyenv
+eval "$(pyenv init --path)"
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+--------------------------------------
+5. Error when running pip install -r requirements.txt
+
+error: subprocess-exited-with-error
+
+× Getting requirements to build wheel did not run successfully.
+│ exit code: 1
+╰─> See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+
+To fix - Use older version of python (3.12 for example worked last time downgrading from 3.14)
+
